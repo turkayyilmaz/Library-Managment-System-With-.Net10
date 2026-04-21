@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Library.Entities/Library.Entities.csproj" />
+  <Project Path="Library.Presentation/Library.Presentation.csproj" />
+  <Project Path="Library.Repositories/Library.Repositories.csproj" />
+  <Project Path="Library.Services/Library.Services.csproj" />
+  <Project Path="Library.web/Library.web.csproj" />
+</Solution>

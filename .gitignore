@@ -1,0 +1,29 @@
+## Ignore Visual Studio temporary files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Ignore build results
+[Bb]in/
+[Oo]bj/
+
+## Ignore log files from your `logs` directory
+logs/
+*.log
+
+## Ignore generated files
+*.Generated.cs
+
+## Ignore local development secrets.
+appsettings.Development.json
+secrets.json
+user-secrets/
+
+## Ignore IDE specific files
+.vs/
+.idea/
+
+## Ignore package directories
+/packages/
+/node_modules/

@@ -1,0 +1,75 @@
+2026-04-19 20:03:29.2605 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-19 20:03:29.2708 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-19 20:03:29.2941 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-19 20:03:41.8510 Info AppDomain Shutting down. LogFactory closing...
+2026-04-19 20:03:41.8510 Info LogFactory has been disposed.
+2026-04-19 20:39:33.5702 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-19 20:39:33.5792 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-19 20:39:33.5979 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-19 20:41:18.5445 Info AppDomain Shutting down. LogFactory closing...
+2026-04-19 20:41:18.5445 Info LogFactory has been disposed.
+2026-04-19 20:59:51.0858 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-19 20:59:51.1100 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-19 20:59:51.1445 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-19 21:11:39.7753 Info AppDomain Shutting down. LogFactory closing...
+2026-04-19 21:11:39.7917 Info LogFactory has been disposed.
+2026-04-19 21:11:49.9501 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-19 21:11:49.9618 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-19 21:11:49.9851 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-19 21:12:16.0424 Info AppDomain Shutting down. LogFactory closing...
+2026-04-19 21:12:16.0589 Info LogFactory has been disposed.
+2026-04-21 15:23:40.3521 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 15:23:40.3521 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 15:23:40.3875 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 15:27:35.4978 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 15:27:35.5083 Info LogFactory has been disposed.
+2026-04-21 15:27:39.0772 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 15:27:39.0852 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 15:27:39.1149 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 15:30:55.0328 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 15:30:55.0328 Info LogFactory has been disposed.
+2026-04-21 15:30:59.0031 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 15:30:59.0124 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 15:30:59.0322 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 15:31:44.3554 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 15:31:44.3657 Info LogFactory has been disposed.
+2026-04-21 15:32:08.3143 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 15:32:08.3143 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 15:32:08.3423 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 15:34:20.8190 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 15:34:20.8287 Info LogFactory has been disposed.
+2026-04-21 15:36:44.4020 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 15:36:44.4127 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 15:36:44.4308 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 15:45:57.5302 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 15:45:57.5392 Info LogFactory has been disposed.
+2026-04-21 15:46:04.5914 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 15:46:04.5996 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 15:46:04.6274 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 15:46:34.6848 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 15:46:34.7002 Info LogFactory has been disposed.
+2026-04-21 16:19:40.9560 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 16:19:40.9560 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 16:19:40.9880 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 16:22:21.9277 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 16:22:21.9386 Info LogFactory has been disposed.
+2026-04-21 16:22:25.9909 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 16:22:25.9909 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 16:22:26.0324 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 16:24:01.9915 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 16:24:02.0019 Info LogFactory has been disposed.
+2026-04-21 16:50:51.8551 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 16:50:51.8642 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 16:50:51.8872 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 16:51:58.5411 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 16:51:58.5578 Info LogFactory has been disposed.
+2026-04-21 17:01:02.8739 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 17:01:02.8739 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 17:01:02.9040 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 17:05:09.0217 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 17:05:09.0366 Info LogFactory has been disposed.
+2026-04-21 17:05:13.4446 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2026-04-21 17:05:13.4546 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.1.1.5033. Product version: 6.1.1+0e83056311dfcda0493d7db60b7191d0927eb5da. GlobalAssemblyCache: False
+2026-04-21 17:05:13.4743 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\ASUS\Desktop\2026 Projeler\Library\Library.web\nlog.config
+2026-04-21 17:05:59.2829 Info AppDomain Shutting down. LogFactory closing...
+2026-04-21 17:05:59.2829 Info LogFactory has been disposed.
